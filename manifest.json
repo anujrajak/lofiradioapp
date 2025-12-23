@@ -1,0 +1,22 @@
+{
+  "name": "LoFi Radio",
+  "short_name": "LoFi Radio",
+  "description": "Chill beats for your day - A curated collection of Lo-Fi radio stations",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#0a0a0f",
+  "theme_color": "#6366f1",
+  "orientation": "portrait-primary",
+  "icons": [
+    {
+      "src": "/vite.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ],
+  "categories": ["music", "entertainment"],
+  "screenshots": [],
+  "shortcuts": []
+}
+
