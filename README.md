@@ -2,6 +2,10 @@
 
 A modern, minimal lo-fi radio player built with React and TypeScript. Stream your favorite lo-fi beats with a beautiful glassmorphism UI.
 
+🌐 **Live Demo**: [https://anujrajak.github.io/lofiradioapp/](https://anujrajak.github.io/lofiradioapp/)
+
+🔗 **Repository**: [https://github.com/anujrajak/lofiradioapp](https://github.com/anujrajak/lofiradioapp)
+
 ## Features
 
 - 🎵 Multiple lo-fi radio stations organized by moods (night, rain, study, sleep, chill)
@@ -35,6 +39,9 @@ pnpm build
 
 # Preview production build
 pnpm preview
+
+# Deploy to GitHub Pages
+pnpm run deploy
 ```
 
 ## Usage
